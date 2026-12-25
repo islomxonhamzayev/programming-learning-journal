@@ -1,5 +1,5 @@
-# Bugun python dasturlash tilini o'ranish challangimizning 5-kuni
-## Bugungi mavzumiz ** LOOPS **- YANI LOOPLAR
+#Bugun python dasturlash tilini o'ranish challangimizning 5-kuni
+##Bugungi mavzumiz ** LOOPS **- YANI LOOPLAR
 ## 1. Sikl nima?
 
 Sikl bir xil kodni bir necha marta takrorlaydi.
