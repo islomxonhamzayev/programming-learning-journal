@@ -1,6 +1,6 @@
-#Bugun python dasturlash tilini o'ranish challangimizning 5-kuni
+# Bugun python dasturlash tilini o'ranish challangimizning 5-kuni
 
-##Bugungi mavzumiz ** LOOPS **- YANI LOOPLAR
+## Bugungi mavzumiz ** LOOPS **- YANI LOOPLAR
 
 ## 1. Sikl nima?
 
